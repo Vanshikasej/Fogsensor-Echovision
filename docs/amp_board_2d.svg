@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="760" viewBox="0 0 1720 760" font-family="Arial, sans-serif">
+<defs><pattern id="hp" x="29.5" width="31" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#66665f"/></pattern>
+<style>.h{font-size:24px;font-weight:bold;fill:#1f1f1f}.n{font-size:14px;fill:#595959;text-anchor:middle}.v{font-size:14px;font-weight:bold;fill:#404040}.t{font-size:15px;font-weight:bold;fill:#1a73bf}.w{font-size:18px;font-weight:bold;fill:#fff}.m{font-size:15px;font-weight:bold}.p{font-size:12px;font-weight:bold;fill:#d94d1a;text-anchor:middle}.L{font-size:18px;font-weight:bold;fill:#fff}.e{font-size:10px;font-weight:bold;fill:#f2d980;text-anchor:middle}</style></defs>
+<rect width="1720" height="760" fill="#f7f7f5"/>
+<rect x="60" y="70" width="1311" height="548" rx="14" fill="#eeebe0"/>
+<text x="60" y="56" class="h">AMPLIFIER BOARD (seen like the photos: column numbers go down from left to right)</text>
+<line x1="75" y1="96" x2="1356" y2="96" stroke="#db3333" stroke-width="3"/>
+<line x1="75" y1="154" x2="1356" y2="154" stroke="#2666d9" stroke-width="3"/>
+<line x1="75" y1="534" x2="1356" y2="534" stroke="#db3333" stroke-width="3"/>
+<line x1="75" y1="592" x2="1356" y2="592" stroke="#2666d9" stroke-width="3"/>
+<rect x="92" y="191" width="1248" height="8" fill="url(#hp)"/>
+<rect x="92" y="221" width="1248" height="8" fill="url(#hp)"/>
+<rect x="92" y="251" width="1248" height="8" fill="url(#hp)"/>
+<rect x="92" y="281" width="1248" height="8" fill="url(#hp)"/>
+<rect x="92" y="311" width="1248" height="8" fill="url(#hp)"/>
+<rect x="92" y="369" width="1248" height="8" fill="url(#hp)"/>
+<rect x="92" y="399" width="1248" height="8" fill="url(#hp)"/>
+<rect x="92" y="429" width="1248" height="8" fill="url(#hp)"/>
+<rect x="92" y="459" width="1248" height="8" fill="url(#hp)"/>
+<rect x="92" y="489" width="1248" height="8" fill="url(#hp)"/>
+<rect x="92" y="106" width="1248" height="8" fill="url(#hp)"/>
+<rect x="92" y="136" width="1248" height="8" fill="url(#hp)"/>
+<rect x="92" y="544" width="1248" height="8" fill="url(#hp)"/>
+<rect x="92" y="574" width="1248" height="8" fill="url(#hp)"/>
+<rect x="75" y="339" width="1281" height="22" fill="#ccc9bf"/>
+<text x="1242" y="173" class="n">15</text><text x="1242" y="523" class="n">15</text>
+<text x="1088" y="173" class="n">20</text><text x="1088" y="523" class="n">20</text>
+<text x="932" y="173" class="n">25</text><text x="932" y="523" class="n">25</text>
+<text x="778" y="173" class="n">30</text><text x="778" y="523" class="n">30</text>
+<text x="622" y="173" class="n">35</text><text x="622" y="523" class="n">35</text>
+<text x="468" y="173" class="n">40</text><text x="468" y="523" class="n">40</text>
+<text x="312" y="173" class="n">45</text><text x="312" y="523" class="n">45</text>
+<text x="158" y="173" class="n">50</text><text x="158" y="523" class="n">50</text>
+<path d="M20 80Q73 95 126 110" stroke="#db3333" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M20 180Q89 160 158 140" stroke="#1f1f1f" stroke-width="7" fill="none" stroke-linecap="round"/>
+<text x="12" y="72" class="v" text-anchor="start" style="fill:#db3333">5 V from main</text>
+<text x="12" y="202" class="v" text-anchor="start">GND from main</text>
+<path d="M96 110Q96 329 96 548" stroke="#db3333" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M126 140Q126 359 126 578" stroke="#1f1f1f" stroke-width="7" fill="none" stroke-linecap="round"/>
+<rect x="760" y="323" width="129" height="42" rx="5" fill="#1a1a1c"/><circle cx="770" cy="355" r="4" fill="#808080"/>
+<text x="824" y="355" class="v" text-anchor="middle" style="fill:#d9d9d9">LM358</text>
+<text x="778" y="305" class="p" text-anchor="start">P8</text>
+<text x="808" y="305" class="p" text-anchor="start">P7</text>
+<text x="840" y="305" class="p" text-anchor="start">P6</text>
+<text x="870" y="305" class="p" text-anchor="start">P5</text>
+<text x="778" y="397" class="p" text-anchor="start">P1</text>
+<text x="808" y="397" class="p" text-anchor="start">P2</text>
+<text x="840" y="397" class="p" text-anchor="start">P3</text>
+<text x="870" y="397" class="p" text-anchor="start">P4</text>
+<path d="M778 195Q778 152 778 110" stroke="#db3333" stroke-width="7" fill="none" stroke-linecap="round"/>
+<polyline points="778,255 684,183 654,140" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<circle cx="684" cy="183" r="10" fill="#f2a64d"/>
+<text x="696" y="172" class="v">104</text>
+<path d="M870 493Q870 536 870 578" stroke="#1f1f1f" stroke-width="7" fill="none" stroke-linecap="round"/>
+<polyline points="1212,493 1196,520 1180,548" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<g transform="translate(1196 520) rotate(119)"><rect x="-18" y="-7" width="36" height="14" rx="6" fill="#d1b380"/><rect x="-10" y="-7" width="3" height="14" fill="#804d1a"/><rect x="-3" y="-7" width="3" height="14" fill="#000"/><rect x="4" y="-7" width="3" height="14" fill="#d9331a"/></g>
+<text x="1208" y="510" class="v">1k</text>
+<polyline points="1212,463 1242,523 1274,578" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<g transform="translate(1242 523) rotate(62)"><rect x="-18" y="-7" width="36" height="14" rx="6" fill="#d1b380"/><rect x="-10" y="-7" width="3" height="14" fill="#804d1a"/><rect x="-3" y="-7" width="3" height="14" fill="#000"/><rect x="4" y="-7" width="3" height="14" fill="#d9331a"/></g>
+<text x="1254" y="512" class="v">1k</text>
+<polyline points="1212,433 1134,441 1118,578" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<rect x="1123" y="426" width="22" height="30" rx="5" fill="#f28026"/><rect x="1139" y="426" width="4" height="30" fill="#e0e0e0"/><text x="1150" y="446" class="v">10µF</text>
+<path d="M1212 403Q1026 429 840 403" stroke="#8c59d9" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M1212 373Q1041 194 870 195" stroke="#8c59d9" stroke-width="7" fill="none" stroke-linecap="round"/>
+<rect x="1201" y="340" width="21" height="24" rx="6" fill="#fff" stroke="#1a73bf" stroke-width="1.5"/><text x="1212" y="357" class="t" text-anchor="middle">V</text>
+<polyline points="498,463 560,437 622,463" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<circle cx="560" cy="437" r="26" fill="#c7ccd6"/><circle cx="560" cy="437" r="14" fill="#666b75"/><text x="560" y="443" class="w" text-anchor="middle">R</text>
+<path d="M498 493Q498 536 498 578" stroke="#1f1f1f" stroke-width="7" fill="none" stroke-linecap="round"/>
+<polyline points="622,403 654,403 684,403" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<circle cx="654" cy="403" r="10" fill="#f2a64d"/>
+<text x="666" y="392" class="v">103</text>
+<polyline points="684,433 746,435 808,433" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<g transform="translate(746 435) rotate(0)"><rect x="-18" y="-7" width="36" height="14" rx="6" fill="#d1b380"/><rect x="-10" y="-7" width="3" height="14" fill="#804d1a"/><rect x="-3" y="-7" width="3" height="14" fill="#000"/><rect x="4" y="-7" width="3" height="14" fill="#d9331a"/></g>
+<text x="758" y="424" class="v">1k</text>
+<polyline points="778,463 793,477 808,463" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<g transform="translate(793 477) rotate(0)"><rect x="-18" y="-7" width="36" height="14" rx="6" fill="#d1b380"/><rect x="-10" y="-7" width="3" height="14" fill="#804d1a"/><rect x="-3" y="-7" width="3" height="14" fill="#000"/><rect x="4" y="-7" width="3" height="14" fill="#d9331a"/></g>
+<text x="805" y="466" class="v">100k</text>
+<rect x="612" y="340" width="21" height="24" rx="6" fill="#fff" stroke="#1a73bf" stroke-width="1.5"/><text x="622" y="357" class="t" text-anchor="middle">R</text>
+<rect x="488" y="340" width="21" height="24" rx="6" fill="#fff" stroke="#1a73bf" stroke-width="1.5"/><text x="498" y="357" class="t" text-anchor="middle">G</text>
+<rect x="670" y="340" width="30" height="24" rx="6" fill="#fff" stroke="#1a73bf" stroke-width="1.5"/><text x="684" y="357" class="t" text-anchor="middle">IN</text>
+<polyline points="778,403 762,393 746,403" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<circle cx="762" cy="393" r="10" fill="#f2a64d"/>
+<text x="774" y="382" class="v">103</text>
+<path d="M746 373Q746 344 746 315" stroke="#8c59d9" stroke-width="7" fill="none" stroke-linecap="round"/>
+<polyline points="746,225 793,211 840,225" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<g transform="translate(793 211) rotate(0)"><rect x="-18" y="-7" width="36" height="14" rx="6" fill="#d1b380"/><rect x="-10" y="-7" width="3" height="14" fill="#804d1a"/><rect x="-3" y="-7" width="3" height="14" fill="#000"/><rect x="4" y="-7" width="3" height="14" fill="#d9331a"/></g>
+<text x="805" y="200" class="v">1k</text>
+<polyline points="840,285 824,271 808,285" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<g transform="translate(824 271) rotate(180)"><rect x="-18" y="-7" width="36" height="14" rx="6" fill="#d1b380"/><rect x="-10" y="-7" width="3" height="14" fill="#804d1a"/><rect x="-3" y="-7" width="3" height="14" fill="#000"/><rect x="4" y="-7" width="3" height="14" fill="#d9331a"/></g>
+<text x="836" y="260" class="v">100k</text>
+<rect x="727" y="340" width="39" height="24" rx="6" fill="#fff" stroke="#1a73bf" stroke-width="1.5"/><text x="746" y="357" class="t" text-anchor="middle">IN2</text>
+<polyline points="808,255 886,251 964,255" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<circle cx="886" cy="251" r="10" fill="#f2a64d"/>
+<text x="898" y="240" class="v">103</text>
+<polyline points="964,195 976,168 964,140" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<g transform="translate(976 168) rotate(-90)"><rect x="-15" y="-6" width="30" height="12" rx="3" fill="#a64040"/><rect x="-13" y="-6" width="5" height="12" fill="#141414"/></g>
+<text x="988" y="157" class="v">D1</text>
+<polyline points="1056,285 1010,285 964,285" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<g transform="translate(1010 285) rotate(180)"><rect x="-15" y="-6" width="30" height="12" rx="3" fill="#a64040"/><rect x="-13" y="-6" width="5" height="12" fill="#141414"/></g>
+<text x="1022" y="274" class="v">D2</text>
+<polyline points="1056,225 1026,189 1026,140" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<circle cx="1026" cy="189" r="10" fill="#f2a64d"/>
+<text x="1038" y="178" class="v">104</text>
+<polyline points="1056,195 1118,170 1150,140" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<g transform="translate(1118 170) rotate(-31)"><rect x="-18" y="-7" width="36" height="14" rx="6" fill="#d1b380"/><rect x="-10" y="-7" width="3" height="14" fill="#804d1a"/><rect x="-3" y="-7" width="3" height="14" fill="#000"/><rect x="4" y="-7" width="3" height="14" fill="#d9331a"/></g>
+<text x="1130" y="159" class="v">1k</text>
+<path d="M1056 315Q1383 315 1710 255" stroke="#73472a" stroke-width="7" fill="none" stroke-linecap="round"/>
+<text x="1490" y="245" class="m" text-anchor="start" style="fill:#73472a">brown wire → ESP32 D34</text>
+<rect x="953" y="340" width="21" height="24" rx="6" fill="#fff" stroke="#1a73bf" stroke-width="1.5"/><text x="964" y="357" class="t" text-anchor="middle">A</text>
+<rect x="1037" y="340" width="39" height="24" rx="6" fill="#fff" stroke="#1a73bf" stroke-width="1.5"/><text x="1056" y="357" class="t" text-anchor="middle">OUT</text>
+<polyline points="250,463 312,437 374,463" stroke="#8c8c8c" stroke-width="2.5" fill="none"/>
+<circle cx="312" cy="437" r="26" fill="#c7ccd6"/><circle cx="312" cy="437" r="14" fill="#666b75"/><text x="312" y="443" class="w" text-anchor="middle">T</text>
+<path d="M250 493Q220 622 190 750" stroke="#f28019" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M374 493Q390 622 404 750" stroke="#db3333" stroke-width="7" fill="none" stroke-linecap="round"/>
+<text x="96" y="730" class="m" text-anchor="start" style="fill:#f28019">orange → MOSFET D (main)</text>
+<text x="406" y="730" class="m" text-anchor="start" style="fill:#db3333">red → main 12 V line</text>
+<rect x="213" y="357" width="198" height="146" fill="none" stroke="#1aa699" stroke-width="4"/>
+<rect x="229" y="323" width="167" height="30" rx="10" fill="#0f6b6b"/><text x="312" y="345" class="L" text-anchor="middle">T: transmitter</text>
+<rect x="461" y="357" width="198" height="146" fill="none" stroke="#1aa699" stroke-width="4"/>
+<rect x="440" y="511" width="240" height="30" rx="10" fill="#0f6b6b"/><text x="560" y="533" class="L" text-anchor="middle">R: receiver (the ear)</text>
+<rect x="750" y="291" width="149" height="112" fill="none" stroke="#1aa699" stroke-width="4"/>
+<line x1="898" y1="347" x2="1266" y2="288" stroke="#1aa699" stroke-width="3"/>
+<rect x="1266" y="273" width="293" height="30" rx="10" fill="#0f6b6b"/><text x="1413" y="295" class="L" text-anchor="middle">LM358: two-stage amplifier</text>
+<rect x="926" y="126" width="174" height="195" fill="none" stroke="#1aa699" stroke-width="4"/>
+<rect x="872" y="92" width="282" height="30" rx="10" fill="#0f6b6b"/><text x="1013" y="114" class="L" text-anchor="middle">Diodes: echo → bump → D34</text>
+<rect x="1100" y="361" width="211" height="225" fill="none" stroke="#1aa699" stroke-width="4"/>
+<rect x="1090" y="594" width="230" height="30" rx="10" fill="#0f6b6b"/><text x="1205" y="616" class="L" text-anchor="middle">Middle voltage 2.5 V</text>
+</svg>
