@@ -152,6 +152,22 @@ Prototype cost: ₹1,780
 | Range | Flat wall, measured with tape | Up to about 4 m |
 | Fog test (HC-SR04) | Steam from a steamer between sensor and target | Target still detected through the steam |
 
+### Boosted receiver (T + R + LM358): build and debug log
+
+The boosted mode (our own 40 kHz transmitter T driven at 12 V, and receiver R with a two-stage LM358 amplifier) is built on a second breadboard. It is **not working yet**. These are the tests we ran, in order, and what each one showed. The test sketches are in [tests/](tests/).
+
+| # | Test | What we saw | What it told us |
+| --- | --- | --- | --- |
+| 1 | Wiring check against the circuit | Missing ground on the new board, D34 wire in the VN pin, both mid-voltage resistors going to ground, one diode reversed, a loose ground bridge between the two ground rails | Fixed all five |
+| 2 | Full test (`FullTest`): lights, buzzer, HC-SR04, amplifier with T silent | Lights, buzzer and HC-SR04 fine. Amplifier output 626 to 677 (out of 4095) with T switched off | The amplifier was making its own signal (self-oscillation) |
+| 3 | Bypassed stage 2 (one stage only) | Output dropped to 0 with T off | Stage 2 (gain about 100) was the part oscillating |
+| 4 | T check with the HC-SR04 (`TRCheck`): T on for 3 s, off for 3 s | With nothing in front, the HC-SR04 said "no echo" while T was off, and read a false 44 to 57 cm while T was on | T is sending 40 kHz sound |
+| 5 | Ping length test (`PingLengthTest`): 0.2, 1, 3, 10, 50 ms pings | Long pings gave readings, short ones mostly 0, numbers jumping between 0 and about 500 | Something reached the amplifier, but not steadily |
+| 6 | Stage 2 back at low gain: three 100k in parallel (about 3x), then three 47k (about 6x) | Output stayed at 0 with T off in both cases, no oscillation | Low gain keeps stage 2 stable |
+| 7 | Same test with R pulled out of the board | Readings still appeared while T was on | What the amplifier picked up was electrical noise from T's 12 V switching, not sound through R |
+
+**Where it stands:** the amplifier is now stable on its own, and T is confirmed to transmit. What R receives is still hidden under electrical pickup from the transmitter's 12 V switching, which leaks through the breadboard and wiring into the amplifier input. Next steps: twist T's two wires together, move T away from R and the LM358, and give the amplifier its own ground wire back to the ESP32. Then repeat test 7 (R out should read 0) before measuring echoes. We had no oscilloscope, so every step was read through the ESP32's ADC on the serial monitor.
+
 ### Where it fails or is limited
 
 - The prototype reaches up to about 4 m (measured). The 15 m target is for the final product (25 kHz sealed transducers, 100 V driver, horn).
@@ -179,8 +195,7 @@ Prototype cost: ₹1,780
 ## 7. Demo and pitch links
 
 - Demo video: https://drive.google.com/file/d/1WBBZ7zpH14FkqgmAfCcevMrcF_znILnI/view?usp=drivesdk
-![alt text](<Screenshot 2026-12-21 at 3.31.25 AM.png>)
-- Pitch deck: https://docs.google.com/presentation/d/10NudpySps55IpvKevpPzt3XHvgcw1ZLu/edit?usp=drivesdk&ouid=101862326359245142304&rtpof=true&sd=true
+- Pitch deck: https://docs.google.com/presentation/d/1pS0xIR_2y2xDzNAU7A9TXDr96TM2KMP_/edit?usp=drivesdk&ouid=101862326359245142304&rtpof=true&sd=true
 - idea submission: https://docs.google.com/presentation/d/1BoZ0IK2ardtY0K4JmdfBGkNbApBj3P1V/edit?usp=drivesdk&ouid=101862326359245142304&rtpof=true&sd=true
 ---
 
